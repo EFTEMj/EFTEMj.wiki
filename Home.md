@@ -16,7 +16,7 @@ This wiki will provide you additional information to the plugins included in EFT
 
 ### Independent plugins
 
-...
+The functions that EFTEMj supports are delivered as independent plugins. There will be no master plugin to select a function, but all plugins can be accessed from the menu entry **[Plugins > EFTEMj]** that is defined by the [plugins.config](http://fiji.sc/Description_of_ImageJ%27s_plugin_architecture#How_does_ImageJ_find_the_plugins.3F) file. Each class that represents a plugin contains the word plugin in it's name.
 
 ### Graphical user interface
 
