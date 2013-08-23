@@ -4,7 +4,7 @@
 
 * Start ImageJ and select the menu entry **[Plugins > New > Plugin]**.
 * Replace the existing code with
-```
+```java
 import ij.*;
 import ij.gui.*;
 import ij.plugin.*;
