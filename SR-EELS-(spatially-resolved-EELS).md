@@ -2,3 +2,13 @@
 
 ### References
 [[Reimer1988](http://dx.doi.org/10.1016/0304-3991%2888%2990126-X)] L. Reimer et al., Ultramicroscopy 24 (1988) 339-354.
+
+### Appendix
+
+#### Process diagram of SR_EELS_CorrectionPlugin.java
+
+![final_Graph_detection.png](https://github.com/EFTEMj/EFTEMj/blob/master/images/final_Graph_detection.png?raw=true)
+
+#### Process diagram of SR_EELS_CorrectionOnlyPlugin.java
+
+![final_Graph_correction.png](https://github.com/EFTEMj/EFTEMj/blob/master/images/final_Graph_correction.png?raw=true)
