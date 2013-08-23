@@ -1,5 +1,6 @@
 * [[Home]]
 * Plugin categories
+ * [[Drift correction|drift]]
  * [[SR-EELS|SR EELS (spatially resolved EELS)]]
 * Tutorials
  * [[GenericDialog tutorial]]
