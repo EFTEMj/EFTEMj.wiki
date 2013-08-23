@@ -4,13 +4,19 @@ Welcome to the EFTEMj wiki!
 
 ## Introduction
 
-This wiki will provide you additional information to the plugins included in EFTEMj.
+This wiki will provide you additional information to the plugins included in EFTEMj. All plugins are separated into different categories. Here is a List of all categories:
 
 * [[SR-EELS|SR EELS (spatially resolved EELS)]] ([source code](https://github.com/EFTEMj/EFTEMj/tree/master/EFTEMj/src/sr_eels))
 * [[Elemental mapping|elemntal_map]] ([source code](https://github.com/EFTEMj/EFTEMj/tree/master/EFTEMj/src/elemental_map))
 * [[Drift correction|drift]] ([source code](https://github.com/EFTEMj/EFTEMj/tree/master/EFTEMj/src/drift))
+* [[Tools]] ([source code](https://github.com/EFTEMj/EFTEMj/tree/master/EFTEMj/src/tools))
+* [[GUI|gui extensions]] ([source code](https://github.com/EFTEMj/EFTEMj/tree/master/EFTEMj/src/gui))
 
 ## Main concepts of EFTEMj
+
+### Independent plugins
+
+...
 
 ### Graphical user interface
 
