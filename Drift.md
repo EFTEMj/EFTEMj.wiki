@@ -21,8 +21,8 @@ The correction is split from the detection to apply the detection on a processed
 
 The drift detection is based on the [normalized cross-correlation][ncc] coefficient. The user selects a region of one image that serves as a template for the method. This template is shifted across all other images (see figure 1) and for each offset (shift), the [normalized cross-correlation][ncc] coefficient is calculated. The maximum defines the shift compared to the template image.
 
-![cross-correlation.png](https://github.com/EFTEMj/EFTEMj/blob/master/images/cross-correlation.png?raw=true)
-**Figure 1** The concept of cross-correlation is shown. There are two images a) & b) showing the same object, but they are shifted c). The template (dashed line) is scanned across the other image starting at d) and ending in position f). For each offset the [normalized cross-correlation][ncc] coefficient is calculated. The coefficient has a maximum when the situation shown in e) occurs.
+![cross-correlation.png](https://github.com/EFTEMj/EFTEMj/blob/master/Documentation/cross-correlation.png?raw=true)<br/>
+**Figure 1.** The concept of drift detection by cross-correlation is shown. There are two images a) & b) showing the same object, but they are shifted c). The template (dashed line) is scanned across the other image starting at d) and ending in position f). For each offset the [normalized cross-correlation][ncc] coefficient is calculated. The coefficient has a maximum when the situation shown in e) occurs.
 
 ### Appendix
 
